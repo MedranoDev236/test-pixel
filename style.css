@@ -1,0 +1,685 @@
+/* ============================================================
+   RESET
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================================
+   VARIABLES
+   ============================================================ */
+:root {
+  --clr-brand-mauve: #5c1a3a;
+  /* Redmond wine */
+  --clr-brand-dark: #5c1a3a;
+  /* "ORIGINAL" & FEEDING heading */
+  --clr-heading-mid: #a5777a;
+  /* "REDMOND" heading & WHAT TO EXPECT bar */
+  --clr-bar: #a5777a;
+  /* section bars */
+  --clr-bg: #ffffff;
+  --clr-bg-alt: #f1ebd8;
+  /* Cream */
+  --clr-text: #1a1a1a;
+  --clr-text-light: #3d3d3d;
+
+  --ff-heading: 'Montserrat', Arial Black, sans-serif;
+  --ff-body: 'Open Sans', Arial, sans-serif;
+
+  --max-w: 600px;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background: #d4cfc9;
+  /* grey outer bg like email client */
+  font-family: var(--ff-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================================
+   EMAIL WRAPPER
+   ============================================================ */
+.email-wrapper {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  background: var(--clr-bg);
+}
+
+/* ============================================================
+   SECTION 1 — HERO
+   ============================================================ */
+.hero-section {
+  background: #ffffff;
+  padding: 28px 32px 0;
+}
+
+/* ── LOGO ─────────────────────────────────────── */
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.logo-icon {
+  width: 52px;
+  height: auto;
+}
+
+.logo-text {
+  font-family: var(--ff-heading);
+  font-size: 1.125rem;
+  font-weight: 900;
+  letter-spacing: .14em;
+  color: #1a1a1a;
+}
+
+.logo-text sup {
+  font-size: .45em;
+  vertical-align: super;
+  letter-spacing: 0;
+}
+
+/* (Headed text now removed, contained in image) */
+
+/* ── CENTERED STACK LAYOUT ───────────────────── */
+.hero-content.centered-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 32px;
+}
+
+.hero-main-image {
+  width: 100%;
+  max-width: 480px;
+  /* Adjust based on asset size */
+  margin-bottom: 30px;
+}
+
+.hero-primary-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+/* RIGHT: copy */
+.hero-copy {
+  flex: 1;
+  padding-top: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-body {
+  font-family: var(--ff-body);
+  font-size: .9rem;
+  color: var(--clr-text-light);
+  line-height: 1.7;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+/* CTA */
+.cta-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--clr-brand-mauve);
+  color: #ffffff;
+  font-family: var(--ff-heading);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: background .2s ease;
+}
+
+.cta-btn:hover,
+.cta-btn:focus-visible {
+  background: var(--clr-brand-dark);
+  outline: none;
+}
+
+/* ============================================================
+   SECTION BAR — "WHAT TO EXPECT"
+   ============================================================ */
+.section-bar {
+  background: var(--clr-bar);
+  padding: 22px 32px;
+  text-align: center;
+}
+
+.section-bar__title {
+  font-family: var(--ff-heading);
+  font-weight: 900;
+  font-size: 1.75rem;
+  color: #ffffff;
+  letter-spacing: .06em;
+}
+
+/* ============================================================
+   SECTION 2 — WHAT TO EXPECT
+   ============================================================ */
+.expect-section {
+  background: var(--clr-bg-alt);
+  /* Light off-white */
+  padding: 40px 20px;
+}
+
+.expect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.expect-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* Make the third card span both columns */
+.expect-card:nth-child(3) {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  text-align: left;
+  padding: 30px 40px;
+}
+
+.expect-card__icon-wrap {
+  width: 70px;
+  height: 70px;
+  border: 2px dashed #8b5b72;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.expect-card:nth-child(3) .expect-card__icon-wrap {
+  margin-bottom: 0;
+  margin-right: 25px;
+  flex-shrink: 0;
+}
+
+.expect-card__icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.expect-card__text {
+  font-family: var(--ff-body);
+  font-size: .95rem;
+  color: var(--clr-text);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Dashed divider */
+.dashed-divider {
+  height: 0;
+  border-top: 2px dashed #c4a882;
+  margin: 40px auto 0;
+  max-width: 700px;
+}
+
+/* ============================================================
+   SECTION 3 — FEEDING TIPS + TRICKS
+   ============================================================ */
+.feeding-section {
+  background: #ffffff;
+  padding: 50px 20px;
+}
+
+.feeding-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.feeding-title {
+  font-family: var(--ff-heading);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #4a1c36;
+  /* Dark mauve */
+  line-height: 1;
+  letter-spacing: .02em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.feeding-subtitle {
+  font-family: var(--ff-body);
+  font-size: 1.3rem;
+  color: #1a1a1a;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin: 5px 0 0 0;
+}
+
+/* Perfect Timeline using true flex inline lines */
+.timeline {
+  max-width: 450px;
+  margin: 0 auto;
+  position: relative;
+  padding: 0 45px;
+  /* Reserve space at the edges for the U-turns! */
+}
+
+.timeline-row {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* Nodes */
+.timeline-node {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-heading);
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #ffffff;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.row-odd .timeline-node {
+  background: #c3aab5;
+  /* light mauve */
+  margin-right: 15px;
+  /* Gap to text */
+}
+
+.row-even .timeline-node {
+  background: #a5777a;
+  /* muted mauve */
+  margin-left: 15px;
+  /* Gap to text */
+}
+
+/* Text block */
+.timeline-text {
+  font-family: var(--ff-body);
+  font-size: .9rem;
+  color: #3d3d3d;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.row-even .timeline-text {
+  text-align: left;
+}
+
+/* Flex lines filling the empty space */
+.timeline-line {
+  flex-grow: 1;
+  border-top: 2px dotted #a5777a;
+  height: 0;
+  margin: 0 15px;
+  /* Spacing from node/text */
+}
+
+.row-odd .timeline-line {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+/* Odd row line goes to right edge perfectly */
+.row-even .timeline-line:first-child {
+  margin-left: 0;
+  margin-right: 15px;
+}
+
+/* Even row left line goes to left edge perfectly */
+.row-even .timeline-line:last-child {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+/* Even row right line goes to right edge perfectly */
+
+/* U-turns at the edges, absolutely positioned within the padding block */
+.timeline-uturn {
+  position: absolute;
+  top: 44px;
+  /* Centers seamlessly on the middle of the row */
+  height: 90px;
+  /* Reaches EXACTLY the middle of the next row */
+  width: 45px;
+  border: 2px dotted #a5777a;
+}
+
+.right-uturn {
+  right: -45px;
+  border-left: none;
+  border-radius: 0 45px 45px 0;
+}
+
+.left-uturn {
+  left: -45px;
+  border-right: none;
+  border-radius: 45px 0 0 45px;
+}
+
+/* ============================================================
+   SECTION 4 — DAILY RED BANNER
+   ============================================================ */
+.daily-red-section {
+  background: #f1ebd8;
+  /* Warm beige matching design */
+  text-align: center;
+  padding-bottom: 45px;
+}
+
+.daily-red-banner-wrap {
+  position: relative;
+  display: block;
+}
+
+/* Gradient fade into the background color */
+.daily-red-banner-wrap::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent 0%, #f1ebd8 100%);
+  pointer-events: none;
+}
+
+.daily-red-banner {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  /* Placeholder min-height to preserve layout before loading */
+  min-height: 250px;
+  background: #cccccc;
+}
+
+.daily-red-content {
+  padding: 40px 30px 0;
+}
+
+.daily-red-subtitle {
+  font-family: var(--ff-body);
+  font-weight: normal;
+  font-size: 1.1rem;
+  letter-spacing: .1em;
+  color: #3d3d3d;
+  margin: 0 0 5px;
+}
+
+.daily-red-title {
+  font-family: var(--ff-heading);
+  font-size: 3rem;
+  font-weight: 900;
+  color: #7b2d26;
+  /* Dark red matching image */
+  margin: 0;
+  line-height: 1;
+}
+
+.daily-red-text {
+  font-family: var(--ff-body);
+  font-size: .85rem;
+  color: #2b2b2b;
+  line-height: 1.5;
+  margin: 20px auto 30px;
+  max-width: 420px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 2px;
+  font-family: var(--ff-body);
+  font-size: .75rem;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn--red {
+  background: #7b2d26;
+  color: #ffffff;
+}
+
+/* ============================================================
+   SECTION 5 — THANK YOU
+   ============================================================ */
+.thank-you-section {
+  background: #ffffff;
+  padding: 45px 30px;
+  text-align: center;
+}
+
+.thank-you-title {
+  font-family: var(--ff-heading);
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #1a1a1a;
+  letter-spacing: .02em;
+  margin: 0 0 15px;
+  line-height: 1.2;
+}
+
+.thank-you-text {
+  font-family: var(--ff-body);
+  font-size: .85rem;
+  line-height: 1.5;
+  color: #3d3d3d;
+  margin: 0;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.email-footer {
+  background: #2e2625;
+  /* Very dark warm brown/grey */
+  padding: 50px 30px 60px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-family: var(--ff-heading);
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: .4em;
+  margin: 0;
+  /* Visual offset for center alignment due to heavy letter-spacing */
+  margin-right: -.4em;
+}
+
+.footer-tagline {
+  font-family: var(--ff-body);
+  font-size: .75rem;
+  font-weight: normal;
+  color: #dedede;
+  letter-spacing: .05em;
+  margin: 10px 0 0;
+}
+
+.footer-follow {
+  font-family: var(--ff-heading);
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff;
+  letter-spacing: .1em;
+  margin: 40px 0 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #ffffff;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icons a:hover {
+  opacity: 0.8;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+/* ============================================================
+   RESPONSIVE — MOBILE (≤ 480px)
+   ============================================================ */
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 24px 20px 0;
+  }
+
+  /* Logo */
+  .logo-text {
+    font-size: 1rem;
+  }
+
+  .logo-icon {
+    width: 34px;
+  }
+
+  /* Heading stacks + smaller */
+  .heading-line--regular {
+    font-size: 1.75rem;
+  }
+
+  .heading-line--brand {
+    font-size: 2.5rem;
+  }
+
+  .heading-line--bold {
+    font-size: 2.5rem;
+  }
+
+  /* Hero Section centered on mobile */
+  .hero-content.centered-stack {
+    padding-top: 10px;
+  }
+
+  .hero-main-image {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+
+  /* Section bar */
+  .section-bar {
+    padding: 18px 20px;
+  }
+
+  .section-bar__title {
+    font-size: 1.4rem;
+  }
+
+  /* Section 2 — single column stacked on mobile */
+  .expect-grid {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  /* Reset Card 3 custom padding to match standard */
+  .expect-card:nth-child(3) {
+    padding: 30px 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .expect-card:nth-child(3) .expect-card__icon-wrap {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  /* Section 3 */
+  .feeding-title {
+    font-size: 2.5rem;
+  }
+
+  .feeding-subtitle {
+    font-size: 1rem;
+  }
+
+  .timeline {
+    padding: 0 30px;
+  }
+
+  /* Shrink padding for narrower mobile U-turns */
+  .timeline-uturn {
+    width: 30px;
+  }
+
+  .right-uturn {
+    right: -30px;
+    border-radius: 0 45px 45px 0;
+  }
+
+  .left-uturn {
+    left: -30px;
+    border-radius: 45px 0 0 45px;
+  }
+
+  /* Sections 4 & 5 */
+  .daily-red-title {
+    font-size: 2.3rem;
+  }
+
+  .daily-red-subtitle {
+    font-size: .9rem;
+  }
+
+  .thank-you-title {
+    font-size: 1.25rem;
+  }
+}
