@@ -13,13 +13,13 @@
    VARIABLES
    ============================================================ */
 :root {
-  --clr-brand-mauve: #5c1a3a;
+  --clr-brand-mauve: #600F41;
   /* Redmond wine */
   --clr-brand-dark: #5c1a3a;
   /* "ORIGINAL" & FEEDING heading */
   --clr-heading-mid: #a5777a;
   /* "REDMOND" heading & WHAT TO EXPECT bar */
-  --clr-bar: #a5777a;
+  --clr-bar: #99676D;
   /* section bars */
   --clr-bg: #ffffff;
   --clr-bg-alt: #f1ebd8;
@@ -30,7 +30,7 @@
   --ff-heading: 'Montserrat', Arial Black, sans-serif;
   --ff-body: 'Open Sans', Arial, sans-serif;
 
-  --max-w: 600px;
+  --max-w: 1000px;
 }
 
 html {
@@ -208,6 +208,7 @@ body {
   flex-direction: row;
   text-align: left;
   padding: 30px 40px;
+  gap: 16px;
 }
 
 .expect-card__icon-wrap {
@@ -228,8 +229,8 @@ body {
 }
 
 .expect-card__icon {
-  width: 32px;
-  height: 32px;
+  width: 75px;
+  height: 75px;
   object-fit: contain;
 }
 
@@ -252,145 +253,23 @@ body {
 /* ============================================================
    SECTION 3 — FEEDING TIPS + TRICKS
    ============================================================ */
+/* ============================================================
+   SECTION 3 — FEEDING TIPS + TRICKS (Image Asset)
+   ============================================================ */
 .feeding-section {
   background: #ffffff;
-  padding: 50px 20px;
+  padding: 0; /* Remove padding as image handles spacing */
 }
 
-.feeding-header {
-  text-align: center;
-  margin-bottom: 40px;
+.feeding-asset-wrap {
+  width: 100%;
+  display: block;
 }
 
-.feeding-title {
-  font-family: var(--ff-heading);
-  font-size: 3.5rem;
-  font-weight: 900;
-  color: #4a1c36;
-  /* Dark mauve */
-  line-height: 1;
-  letter-spacing: .02em;
-  margin: 0;
-  text-transform: uppercase;
-}
-
-.feeding-subtitle {
-  font-family: var(--ff-body);
-  font-size: 1.3rem;
-  color: #1a1a1a;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  margin: 5px 0 0 0;
-}
-
-/* Perfect Timeline using true flex inline lines */
-.timeline {
-  max-width: 450px;
-  margin: 0 auto;
-  position: relative;
-  padding: 0 45px;
-  /* Reserve space at the edges for the U-turns! */
-}
-
-.timeline-row {
-  height: 90px;
-  display: flex;
-  align-items: center;
-  position: relative;
-}
-
-/* Nodes */
-.timeline-node {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--ff-heading);
-  font-size: 1.8rem;
-  font-weight: 900;
-  color: #ffffff;
-  flex-shrink: 0;
-  line-height: 1;
-}
-
-.row-odd .timeline-node {
-  background: #c3aab5;
-  /* light mauve */
-  margin-right: 15px;
-  /* Gap to text */
-}
-
-.row-even .timeline-node {
-  background: #a5777a;
-  /* muted mauve */
-  margin-left: 15px;
-  /* Gap to text */
-}
-
-/* Text block */
-.timeline-text {
-  font-family: var(--ff-body);
-  font-size: .9rem;
-  color: #3d3d3d;
-  line-height: 1.5;
-  margin: 0;
-}
-
-.row-even .timeline-text {
-  text-align: left;
-}
-
-/* Flex lines filling the empty space */
-.timeline-line {
-  flex-grow: 1;
-  border-top: 2px dotted #a5777a;
-  height: 0;
-  margin: 0 15px;
-  /* Spacing from node/text */
-}
-
-.row-odd .timeline-line {
-  margin-right: 0;
-  margin-left: 15px;
-}
-
-/* Odd row line goes to right edge perfectly */
-.row-even .timeline-line:first-child {
-  margin-left: 0;
-  margin-right: 15px;
-}
-
-/* Even row left line goes to left edge perfectly */
-.row-even .timeline-line:last-child {
-  margin-right: 0;
-  margin-left: 15px;
-}
-
-/* Even row right line goes to right edge perfectly */
-
-/* U-turns at the edges, absolutely positioned within the padding block */
-.timeline-uturn {
-  position: absolute;
-  top: 44px;
-  /* Centers seamlessly on the middle of the row */
-  height: 90px;
-  /* Reaches EXACTLY the middle of the next row */
-  width: 45px;
-  border: 2px dotted #a5777a;
-}
-
-.right-uturn {
-  right: -45px;
-  border-left: none;
-  border-radius: 0 45px 45px 0;
-}
-
-.left-uturn {
-  left: -45px;
-  border-right: none;
-  border-radius: 45px 0 0 45px;
+.feeding-full-image {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* ============================================================
@@ -446,7 +325,7 @@ body {
   font-family: var(--ff-heading);
   font-size: 3rem;
   font-weight: 900;
-  color: #7b2d26;
+  color: #7C2529;
   /* Dark red matching image */
   margin: 0;
   line-height: 1;
@@ -479,7 +358,7 @@ body {
 }
 
 .btn--red {
-  background: #7b2d26;
+  background: #7C2529;
   color: #ffffff;
 }
 
@@ -514,7 +393,7 @@ body {
    FOOTER
    ============================================================ */
 .email-footer {
-  background: #2e2625;
+  background: #302828;
   /* Very dark warm brown/grey */
   padding: 50px 30px 60px;
   text-align: center;
